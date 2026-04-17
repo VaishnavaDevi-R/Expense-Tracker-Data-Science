@@ -119,7 +119,7 @@ streamlit run app.py
 
 ### 🥧 Expense Distribution
 
-![Pie Chart](images/expense_distribution.png)
+![Pie Chart](images/expense_distribution1.png)
 
 ---
 
